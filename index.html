@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kiểm toán – Định hướng Chứng chỉ Quốc tế ICAEW CFAB | Học viện Tài chính (AOF)</title>
+<meta name="description" content="Chương trình Đại học Chính quy Kiểm toán, Định hướng Chứng chỉ Quốc tế ICAEW CFAB tại Học viện Tài chính (AOF). Mã ngành 7340302 · Mã xét tuyển HC1001QT. Tích hợp 6 học phần chuẩn quốc tế, sẵn sàng làm việc tại Big4 và tập đoàn đa quốc gia.">
+<link rel="canonical" href="{{SITE_URL}}">
+
+<!-- Open Graph / Zalo / Facebook share -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Kiểm toán – Định hướng Chứng chỉ Quốc tế ICAEW CFAB | Học viện Tài chính">
+<meta property="og:description" content="Mã ngành 7340302 · Mã xét tuyển HC1001QT. Tích hợp 6 học phần chuẩn quốc tế ICAEW CFAB ngay trong chương trình cử nhân.">
+<meta property="og:image" content="{{SITE_URL}}/assets/images/og-image.jpg">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="assets/icons/ddd.png">
+<link rel="apple-touch-icon" href="assets/icons/ddd.png">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<!-- AOS - Animate On Scroll -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { 900: '#0D1B3E', 700: '#1B2E63' },
+          gold: { 500: '#C9A24B', 400: '#D6B876', 600: '#B0873A' },
+          ivory: { 50: '#F7F6F2' },
+          ink: { 900: '#111318' },
+          slate: { 500: '#5B6472' },
+        },
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          body: ['"Be Vietnam Pro"', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace'],
+        },
+      }
+    }
+  }
+</script>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body bg-ivory-50 text-ink-900 antialiased">
+
+<!-- ============ SKIP LINK (a11y) ============ -->
+<a href="#main-content" class="skip-link">Bỏ qua, đi tới nội dung chính</a>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="fixed top-0 inset-x-0 z-50 header-glass">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="flex items-center justify-between h-16 md:h-20">
+
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center gap-3 shrink-0 group">
+        <img src="assets/icons/logo.png" alt="Logo Học viện Tài chính AOF" class="header-logo" loading="eager">
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex items-center gap-8" aria-label="Điều hướng chính">
+        <a href="#vi-sao" class="nav-link">Vì sao chọn ngành</a>
+        <a href="#cfab" class="nav-link">Học phần CFAB</a>
+        <a href="#lo-trinh" class="nav-link">Lộ trình</a>
+        <a href="#giang-vien" class="nav-link">Giảng viên</a>
+        <a href="#tuyen-sinh" class="nav-link">Tuyển sinh</a>
+        <a href="#faq" class="nav-link">Q&amp;A</a>
+      </nav>
+
+      <div class="hidden lg:block">
+        <a href="https://forms.gle/k5D3eEL2wq5yobf47" target="_blank" rel="noopener" class="btn-gold-sm">Đăng ký tư vấn</a>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button id="menu-toggle" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-ivory-50" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" id="icon-menu-open" class="w-6 h-6"></i>
+        <i data-lucide="x" id="icon-menu-close" class="w-6 h-6 hidden"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu panel -->
+  <div id="mobile-menu" class="lg:hidden mobile-menu">
+    <nav class="flex flex-col gap-1 px-5 py-4" aria-label="Điều hướng di động">
+      <a href="#vi-sao" class="mobile-nav-link">Vì sao chọn ngành</a>
+      <a href="#cfab" class="mobile-nav-link">Học phần CFAB</a>
+      <a href="#lo-trinh" class="mobile-nav-link">Lộ trình</a>
+      <a href="#giang-vien" class="mobile-nav-link">Giảng viên</a>
+      <a href="#co-so-vat-chat" class="mobile-nav-link">Cơ sở vật chất</a>
+      <a href="#nghe-nghiep" class="mobile-nav-link">Cơ hội nghề nghiệp</a>
+      <a href="#tuyen-sinh" class="mobile-nav-link">Tuyển sinh</a>
+      <a href="#faq" class="mobile-nav-link">Q&amp;A</a>
+      <a href="https://forms.gle/k5D3eEL2wq5yobf47" target="_blank" rel="noopener" class="btn-gold-sm justify-center mt-3">Đăng ký tư vấn</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero-section relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 pt-28 pb-16 md:pt-40 md:pb-24 grid lg:grid-cols-[1.1fr_0.9fr] gap-12 items-center min-h-[92vh] lg:min-h-screen">
+
+      <!-- Text column -->
+      <div data-aos="fade-up" data-aos-duration="700">
+        <p class="eyebrow text-gold-500">Học viện Tài chính (AOF) · Khoa Kế toán</p>
+
+        <h1 class="font-display font-800 text-ivory-50 leading-[0.95] mt-4 hero-headline">
+          KIỂM TOÁN
+        </h1>
+
+        <p class="mt-5 text-lg md:text-xl text-ivory-50/90 font-medium max-w-xl">
+          Chương trình Đại học Chính quy Định hướng Chứng chỉ Quốc tế ICAEW CFAB
+        </p>
+
+        <!-- Admission code badge -->
+        <div class="admission-badge mt-7" role="group" aria-label="Mã tuyển sinh">
+          <span class="block text-gold-500 font-mono font-600 text-lg md:text-xl tracking-wide">Mã xét tuyển: HC1001QT</span>
+          <span class="block text-ivory-50/70 font-mono font-500 text-sm mt-1">Mã ngành: 7340302</span>
+        </div>
+
+        <p class="mt-6 text-ivory-50/80 leading-relaxed max-w-xl">
+          Đào tạo nhân lực kiểm toán chất lượng cao theo chuẩn mực Việt Nam &amp; quốc tế (ISA, IFRS), tích hợp
+          6 học phần chuẩn ICAEW ngay trong chương trình cử nhân — sẵn sàng làm việc tại Big4 và tập đoàn đa
+          quốc gia ngay sau khi tốt nghiệp.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 mt-9">
+          <a href="#vi-sao" class="btn-outline-gold">
+            Khám phá chương trình
+            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+          <a href="https://forms.gle/k5D3eEL2wq5yobf47" target="_blank" rel="noopener" class="btn-gold">
+            Đăng ký tư vấn
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+
+    </div>
+
+    <!-- scroll cue -->
+    <div class="scroll-cue" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+
+
+  <!-- ============ VÌ SAO CHỌN NGÀNH ============ -->
+  <section id="vi-sao" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Lý do lựa chọn</p>
+        <h2 class="section-title">Vì sao chọn ngành Kiểm toán<br class="hidden md:block"> Định hướng Chứng chỉ Quốc tế</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+
+        <div class="reason-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="reason-icon"><i data-lucide="trending-up"></i></div>
+          <h3>Khát nhân lực chất lượng cao</h3>
+          <p>Ngành đi trước đón đầu xu hướng hội nhập, mở ra cơ hội thăng tiến nhanh, được săn đón tại tập đoàn lớn, công ty đa quốc gia, Big4.</p>
+        </div>
+
+        <div class="reason-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="reason-icon"><i data-lucide="globe"></i></div>
+          <h3>"Tấm vé" công dân toàn cầu</h3>
+          <p>Sinh viên vừa vững chuyên môn trong nước vừa thành thạo chuẩn mực quốc tế, sẵn sàng làm việc toàn cầu, du học hoặc tu nghiệp nước ngoài.</p>
+        </div>
+
+        <div class="reason-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="reason-icon"><i data-lucide="banknote"></i></div>
+          <h3>Thu nhập &amp; đãi ngộ hấp dẫn</h3>
+          <p>Mức lương vượt trội, lộ trình thăng tiến rõ ràng, môi trường làm việc năng động, chuyên nghiệp.</p>
+        </div>
+
+        <div class="reason-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="reason-icon"><i data-lucide="brain-circuit"></i></div>
+          <h3>Công việc thông minh, không nhàm chán</h3>
+          <p>Rèn luyện đạo đức nghề nghiệp, tư duy xử lý số liệu, liên tục cập nhật kiến thức mới.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE: 6 HỌC PHẦN CFAB (HONEYCOMB) ============ -->
+  <section id="cfab" class="section-ivory cfab-section">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Điểm nhấn chương trình</p>
+        <h2 class="section-title">Tích hợp 6 học phần chuyên ngành<br class="hidden md:block"> theo chuẩn ICAEW CFAB</h2>
+        <p class="section-sub">Chạm hoặc di chuột vào từng tổ ong để xem tên học phần bằng tiếng Anh</p>
+      </div>
+
+      <!-- Desktop honeycomb -->
+      <div class="hex-honeycomb hidden md:flex" data-aos="zoom-in" data-aos-delay="100">
+        <div class="hex-row">
+          <button type="button" class="hex-cell" data-vi="Luật kinh doanh" data-en="Business Law">
+            <span class="hex-inner">
+              <i data-lucide="scale" class="hex-icon"></i>
+              <span class="hex-vi">Luật kinh doanh</span>
+              <span class="hex-en">Business Law</span>
+            </span>
+          </button>
+          <button type="button" class="hex-cell" data-vi="Thuế căn bản" data-en="Tax Fundamentals">
+            <span class="hex-inner">
+              <i data-lucide="receipt" class="hex-icon"></i>
+              <span class="hex-vi">Thuế căn bản</span>
+              <span class="hex-en">Tax Fundamentals</span>
+            </span>
+          </button>
+          <button type="button" class="hex-cell" data-vi="Kế toán tài chính cơ bản" data-en="Accounting Fundamentals">
+            <span class="hex-inner">
+              <i data-lucide="book-open-check" class="hex-icon"></i>
+              <span class="hex-vi">Kế toán tài chính cơ bản</span>
+              <span class="hex-en">Accounting Fundamentals</span>
+            </span>
+          </button>
+        </div>
+        <div class="hex-row hex-row-offset">
+          <button type="button" class="hex-cell" data-vi="Thông tin quản trị KD &amp; hiệu quả hoạt động" data-en="Business Insight and Performance">
+            <span class="hex-inner">
+              <i data-lucide="bar-chart-3" class="hex-icon"></i>
+              <span class="hex-vi">Thông tin quản trị KD &amp; hiệu quả hoạt động</span>
+              <span class="hex-en">Business Insight and Performance</span>
+            </span>
+          </button>
+          <button type="button" class="hex-cell" data-vi="Bền vững &amp; Đạo đức nghề nghiệp" data-en="Sustainability and Ethics">
+            <span class="hex-inner">
+              <i data-lucide="leaf" class="hex-icon"></i>
+              <span class="hex-vi">Bền vững &amp; Đạo đức nghề nghiệp</span>
+              <span class="hex-en">Sustainability and Ethics</span>
+            </span>
+          </button>
+          <button type="button" class="hex-cell" data-vi="Nguyên lý dịch vụ đảm bảo &amp; rủi ro" data-en="Assurance and Risk Fundamentals">
+            <span class="hex-inner">
+              <i data-lucide="shield-check" class="hex-icon"></i>
+              <span class="hex-vi">Nguyên lý dịch vụ đảm bảo &amp; rủi ro</span>
+              <span class="hex-en">Assurance and Risk Fundamentals</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile: simplified 2-column grid -->
+      <div class="hex-grid-mobile sm:hidden">
+        <button type="button" class="hex-cell-mobile" data-vi="Luật kinh doanh" data-en="Business Law">
+          <span class="hex-mini" aria-hidden="true"></span>
+          <span class="hex-cell-mobile-text">
+            <span class="hex-vi">Luật kinh doanh</span>
+            <span class="hex-en">Business Law</span>
+          </span>
+        </button>
+        <button type="button" class="hex-cell-mobile" data-vi="Thuế căn bản" data-en="Tax Fundamentals">
+          <span class="hex-mini" aria-hidden="true"></span>
+          <span class="hex-cell-mobile-text">
+            <span class="hex-vi">Thuế căn bản</span>
+            <span class="hex-en">Tax Fundamentals</span>
+          </span>
+        </button>
+        <button type="button" class="hex-cell-mobile" data-vi="Kế toán tài chính cơ bản" data-en="Accounting Fundamentals">
+          <span class="hex-mini" aria-hidden="true"></span>
+          <span class="hex-cell-mobile-text">
+            <span class="hex-vi">Kế toán tài chính cơ bản</span>
+            <span class="hex-en">Accounting Fundamentals</span>
+          </span>
+        </button>
+        <button type="button" class="hex-cell-mobile" data-vi="Thông tin quản trị KD &amp; hiệu quả hoạt động" data-en="Business Insight and Performance">
+          <span class="hex-mini" aria-hidden="true"></span>
+          <span class="hex-cell-mobile-text">
+            <span class="hex-vi">Thông tin quản trị KD &amp; hiệu quả hoạt động</span>
+            <span class="hex-en">Business Insight and Performance</span>
+          </span>
+        </button>
+        <button type="button" class="hex-cell-mobile" data-vi="Bền vững &amp; Đạo đức nghề nghiệp" data-en="Sustainability and Ethics">
+          <span class="hex-mini" aria-hidden="true"></span>
+          <span class="hex-cell-mobile-text">
+            <span class="hex-vi">Bền vững &amp; Đạo đức nghề nghiệp</span>
+            <span class="hex-en">Sustainability and Ethics</span>
+          </span>
+        </button>
+        <button type="button" class="hex-cell-mobile" data-vi="Nguyên lý dịch vụ đảm bảo &amp; rủi ro" data-en="Assurance and Risk Fundamentals">
+          <span class="hex-mini" aria-hidden="true"></span>
+          <span class="hex-cell-mobile-text">
+            <span class="hex-vi">Nguyên lý dịch vụ đảm bảo &amp; rủi ro</span>
+            <span class="hex-en">Assurance and Risk Fundamentals</span>
+          </span>
+        </button>
+      </div>
+
+      <p class="cfab-note" data-aos="fade-up">
+        Những học phần này chính là nền tảng của chứng chỉ quốc tế CFAB, giúp sinh viên vừa hoàn thành chương
+        trình đại học, vừa chinh phục chứng chỉ được công nhận toàn cầu.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ LỘ TRÌNH 3.5 NĂM ============ -->
+  <section id="lo-trinh" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Hành trình đào tạo</p>
+        <h2 class="section-title">Lộ trình học tập 3.5 năm</h2>
+        <p class="section-sub">Tỷ lệ đào tạo <strong class="text-navy-900 font-mono">50% Tiếng Anh – 50% Tiếng Việt</strong> · tốt nghiệp sớm hơn nửa năm so với chương trình chuẩn</p>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+        <div class="timeline-track" aria-hidden="true"></div>
+
+        <div class="timeline-item">
+          <span class="timeline-dot">1</span>
+          <div class="timeline-card">
+            <h3>Năm 1</h3>
+            <p>Xây dựng nền tảng Anh ngữ học thuật + kiến thức đại cương.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-dot">2</span>
+          <div class="timeline-card">
+            <h3>Năm 2 – 3</h3>
+            <p>Học các học phần cốt lõi bằng tiếng Anh, tích hợp 6 học phần chuẩn CFAB, xây dựng nền tảng kiến thức chuyên ngành và thực tế cho sinh viên </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-dot">3</span>
+          <div class="timeline-card">
+            <h3>Học kỳ cuối</h3>
+            <p>Thực tập tốt nghiệp, hoàn thiện kỹ năng thuyết trình, làm việc nhóm, lập báo cáo tài chính bằng tiếng Anh — tốt nghiệp sau <strong>3.5 năm</strong>.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-dot">4</span>
+          <div class="timeline-card">
+            <h3>Sau tốt nghiệp</h3>
+            <p>Có bằng cử nhân + cơ hội tiếp tục chinh phục các chứng chỉ quốc tế.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Degree vs Certificate — clearly separated -->
+      <div class="grid lg:grid-cols-2 gap-6 mt-16">
+
+        <div class="degree-block degree-block--primary" data-aos="fade-up">
+          <div class="degree-block-head">
+            <i data-lucide="award" class="w-7 h-7"></i>
+            <span class="degree-block-badge">Chắc chắn nhận được</span>
+          </div>
+          <h3>Bằng cấp được cấp</h3>
+          <ul class="degree-list">
+            <li>Bằng cử nhân hệ Đại học Chính quy Chương trình Định hướng Chứng chỉ quốc tế của Học viện Tài chính</li>
+          </ul>
+        </div>
+
+        <div class="degree-block degree-block--secondary" data-aos="fade-up" data-aos-delay="100">
+          <div class="degree-block-head">
+            <i data-lucide="target" class="w-7 h-7"></i>
+            <span class="degree-block-badge degree-block-badge--outline">Cần thi thêm / cơ hội mở rộng</span>
+          </div>
+          <h3>Cơ hội chứng chỉ quốc tế</h3>
+          <ul class="degree-list">
+            <li>Chứng chỉ quốc tế CFAB (Tài chính, Kế toán và Kinh doanh) của ICAEW</li>
+            <li>Danh vị ICAEW Business and Finance Professional</li>
+            <li>Cơ hội thi chuyển đổi: CPA Việt Nam, CA Canada, CA New Zealand, ICAEW ACA, chứng chỉ Kiểm toán nội bộ / Kiểm soát nội bộ &amp; Quản lý rủi ro quốc tế</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ĐỘI NGŨ GIẢNG VIÊN (navy) ============ -->
+  <section id="giang-vien" class="section-navy">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-500">Con người làm nên chất lượng</p>
+        <h2 class="section-title section-title--light">Đội ngũ giảng viên</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-[1fr_1.1fr_1fr] gap-10 items-start mt-12">
+
+        <!-- Ảnh đội ngũ giảng viên -->
+        <div data-aos="fade-right">
+          <div class="faculty-photo-wrap">
+            <img src="assets/images/teachers.jpg" alt="Đội ngũ giảng viên Bộ môn Kiểm toán – Học viện Tài chính" loading="lazy" class="faculty-photo">
+          </div>
+        </div>
+
+        <!-- Blockquote -->
+        <div data-aos="fade-up">
+          <blockquote class="faculty-quote">
+            <i data-lucide="quote" class="w-8 h-8 text-gold-500 mb-4"></i>
+            <p>Chất lượng đào tạo tại Học viện Tài chính (AOF) luôn được bảo chứng bởi dàn giảng viên "xịn xò". Không chỉ là những nhà nghiên cứu hay chuyên gia tư vấn chính sách cho các Bộ, Ngành, các thầy cô tại Bộ môn còn là những người truyền lửa cực kỳ nhiệt huyết. Phong cách giảng dạy tận tình, gần gũi nhưng vẫn giữ vững sự kỷ luật cần thiết. Các thầy cô luôn nỗ lực hết mình để kế thừa và phát huy uy tín của Khoa Kế toán, Học viện Tài chính, sẵn sàng dẫn dắt bạn vượt qua mọi thử thách trên con đường chinh phục lĩnh vực kiểm toán quốc tế.</p>
+          </blockquote>
+        </div>
+
+        <!-- Faculty tree -->
+        <div class="ftree" data-aos="fade-left">
+
+          <!-- Root: 14 Giảng viên -->
+          <div class="ftree-root">
+            <span class="ftree-root-num font-mono">14</span>
+            <span class="ftree-root-label">Giảng viên</span>
+          </div>
+
+          <!-- Level 1: Học vị / Chức danh -->
+          <div class="ftree-ranks">
+            <div class="ftree-rank">
+              <span class="ftree-rank-num font-mono">2</span>
+              <span class="ftree-rank-label">Phó Giáo sư</span>
+            </div>
+            <div class="ftree-rank">
+              <span class="ftree-rank-num font-mono">9</span>
+              <span class="ftree-rank-label">Tiến sĩ</span>
+            </div>
+            <div class="ftree-rank">
+              <span class="ftree-rank-num font-mono">2</span>
+              <span class="ftree-rank-label">Thạc sĩ</span>
+            </div>
+            <div class="ftree-rank">
+              <span class="ftree-rank-num font-mono">1</span>
+              <span class="ftree-rank-label">Nghiên cứu sinh</span>
+            </div>
+          </div>
+
+          <!-- Divider -->
+          <div class="ftree-divider">Trong đó sở hữu chứng chỉ</div>
+
+          <!-- Level 2: Chứng chỉ chuyên môn -->
+          <div class="ftree-certs">
+            <div class="ftree-cert">
+              <span class="ftree-cert-num font-mono">5</span>
+              <span class="ftree-cert-label">CPA<br>Việt Nam</span>
+            </div>
+            <div class="ftree-cert">
+              <span class="ftree-cert-num font-mono">4</span>
+              <span class="ftree-cert-label">ACCA<br>Quốc tế</span>
+            </div>
+            <div class="ftree-cert">
+              <span class="ftree-cert-num font-mono">2</span>
+              <span class="ftree-cert-label">CFAB<br>(ICAEW)</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ============ CƠ SỞ VẬT CHẤT ============ -->
+  <section id="co-so-vat-chat" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Môi trường học tập</p>
+        <h2 class="section-title">Cơ sở vật chất</h2>
+        <p class="section-sub">2 cơ sở: <strong>58 Lê Văn Hiến</strong> và <strong>69 Đức Thắng</strong> </p>
+      </div>
+
+      <div class="campus-gallery" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="campus-photo-wrap">
+          <img src="assets/images/campus-1.jpg" alt="Cổng trường và logo Học viện Tài chính" loading="lazy" class="campus-photo">
+        </div>
+
+        <div class="campus-photo-wrap">
+          <img src="assets/images/campus-2.jpg" alt="Tòa nhà giảng đường Học viện Tài chính" loading="lazy" class="campus-photo">
+        </div>
+
+        <div class="campus-photo-wrap">
+          <img src="assets/images/campus-3.jpg" alt="Phòng học có máy chiếu và điều hòa" loading="lazy" class="campus-photo">
+        </div>
+
+        <div class="campus-photo-wrap">
+          <img src="assets/images/campus-4.jpg" alt="Phòng thực hành máy tính" loading="lazy" class="campus-photo">
+        </div>
+
+        <div class="campus-photo-wrap">
+          <img src="assets/images/campus-5.jpg" alt="Thư viện trung tâm" loading="lazy" class="campus-photo">
+        </div>
+
+        <div class="campus-photo-wrap">
+          <img src="assets/images/campus-6.jpg" alt="Khuôn viên cơ sở Đức Thắng" loading="lazy" class="campus-photo">
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ HOẠT ĐỘNG NGOẠI KHÓA & THÀNH TÍCH ============ -->
+  <section id="hoat-dong" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Trải nghiệm thực tế</p>
+        <h2 class="section-title">Hoạt động ngoại khóa &amp; Thành tích</h2>
+      </div>
+
+      <!-- Trophies first -->
+      <div class="grid sm:grid-cols-2 gap-6 mt-12">
+        <div class="trophy-card" data-aos="fade-up">
+          <i data-lucide="trophy" class="trophy-icon"></i>
+          <h3>Quán quân Vietnam ESG Challenge 2023</h3>
+          <p>Cuộc thi về quản trị doanh nghiệp bền vững, đồng tổ chức bởi ICAEW.</p>
+        </div>
+        <div class="trophy-card" data-aos="fade-up" data-aos-delay="100">
+          <i data-lucide="medal" class="trophy-icon"></i>
+          <h3>Giải Nhất cuộc thi học thuật Kế toán – Kiểm toán</h3>
+          <p>Phối hợp cùng KPMG Việt Nam.</p>
+        </div>
+      </div>
+
+      <!-- Other experiences -->
+      <div class="grid md:grid-cols-3 gap-6 mt-6">
+        <div class="activity-card" data-aos="fade-up">
+          <i data-lucide="plane" class="activity-icon"></i>
+          <h4>Chuyến đi thực tế doanh nghiệp</h4>
+          <p>Tại Vietnam Airlines, Deloitte, RSM, UHY (Big4/Big6) — tìm hiểu quy trình kiểm toán nội bộ thực tế, giao lưu lãnh đạo cấp cao.</p>
+        </div>
+        <div class="activity-card" data-aos="fade-up" data-aos-delay="100">
+          <i data-lucide="flag" class="activity-icon"></i>
+          <h4>Sân chơi học thuật</h4>
+          <p>Tham gia AAC (Auditing and Accounting Challenge), IFRS Challenge, DAMC, AAAF (Accounting and Auditing Festival).</p>
+        </div>
+        <div class="activity-card" data-aos="fade-up" data-aos-delay="200">
+          <i data-lucide="users" class="activity-icon"></i>
+          <h4>Mạng lưới CLB Kế toán – Kiểm toán</h4>
+          <p>Workshop, kết nối mentor, rèn luyện tư duy chủ động.</p>
+        </div>
+      </div>
+
+      <!-- Ảnh hoạt động cuộc thi -->
+      <div class="activity-photo-wrap" data-aos="fade-up" data-aos-delay="100">
+        <img
+          src="assets/images/cuocthi1.jpg"
+          alt="Sinh viên Kiểm toán AOF tham dự cuộc thi học thuật"
+          loading="lazy"
+          class="activity-photo"
+        >
+        <p class="activity-photo-caption">Sinh viên Kiểm toán — Định hướng ICAEW CFAB tham dự cuộc thi học thuật</p>
+      </div>
+    </div>
+  </section>
+  <section id="nghe-nghiep" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Tương lai nghề nghiệp</p>
+        <h2 class="section-title">Cơ hội nghề nghiệp</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6 mt-12">
+
+        <div class="career-card" data-aos="fade-up">
+          <i data-lucide="landmark" class="career-icon"></i>
+          <h3>Khối Nhà nước</h3>
+          <p>Cán bộ, công chức từ Trung ương đến địa phương tại Kiểm toán Nhà nước, Ngân sách, Kho bạc, Thuế, Hải quan, Chứng khoán, Ngân hàng, Bảo hiểm, Đầu tư...</p>
+        </div>
+
+        <div class="career-card" data-aos="fade-up" data-aos-delay="100">
+          <i data-lucide="building-2" class="career-icon"></i>
+          <h3>Khối Doanh nghiệp</h3>
+          <p>Nhân sự quản lý/chuyên môn tại các bộ phận Tài chính – Kế toán, Kiểm toán, Kiểm soát nội bộ, Quản lý rủi ro, Kế hoạch, Phát triển bền vững. Với lợi thế ICAEW: chuyên gia dịch vụ đảm bảo quốc tế, tư vấn tài chính/thuế/đầu tư xuyên biên giới, hoặc khởi nghiệp dịch vụ kế toán – tư vấn.</p>
+        </div>
+
+        <div class="career-card" data-aos="fade-up" data-aos-delay="200">
+          <i data-lucide="graduation-cap" class="career-icon"></i>
+          <h3>Khối Đào tạo &amp; Nghiên cứu</h3>
+          <p>Giảng viên, trợ giảng tại các trường đại học/cao đẳng; nghiên cứu viên tại viện nghiên cứu; chuyên gia khoa học dữ liệu ứng dụng Big Data hỗ trợ ra quyết định kinh doanh.</p>
+        </div>
+
+      </div>
+
+      <!-- Ảnh cơ hội nghề nghiệp -->
+      <div class="activity-photo-wrap" data-aos="fade-up" data-aos-delay="100">
+        <img
+          src="assets/images/job1.jpg"
+          alt="Cơ hội nghề nghiệp ngành Kiểm toán ICAEW CFAB"
+          loading="lazy"
+          class="activity-photo"
+        >
+        <p class="activity-photo-caption">Sinh viên Kiểm toán AOF — sẵn sàng chinh phục môi trường làm việc chuyên nghiệp</p>
+      </div>
+    </div>
+  </section>
+  <section id="sinh-vien" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Người thật, việc thật</p>
+        <h2 class="section-title">Lời chia sẻ của sinh viên</h2>
+      </div>
+
+      <div class="testimonial-track" data-aos="fade-up" data-aos-delay="100">
+
+        <article class="testimonial-card">
+          <div class="testimonial-avatar-wrap">
+            <img src="assets/images/student1.jpg" alt="Chân dung sinh viên Lưu Hà Oanh" loading="lazy" class="testimonial-avatar-img">
+          </div>
+          <i data-lucide="quote" class="testimonial-quote-icon"></i>
+          <p class="testimonial-quote">"Chương trình cho chúng em cơ hội gặp gỡ các anh chị mentor từ Deloitte, RSM, UHY… Nghe những chia sẻ trực tiếp từ các cô chú lãnh đạo, em thấy vững tin hơn hẳn về con đường mình chọn"</p>
+          <p class="testimonial-name">Lưu Hà Oanh</p>
+          <p class="testimonial-role">Sinh viên khoá K60 · CQ60/22.08CLC</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-avatar-wrap">
+            <img src="assets/images/student2.jpg" alt="Chân dung sinh viên Lã Thanh Huyền" loading="lazy" class="testimonial-avatar-img">
+          </div>
+          <i data-lucide="quote" class="testimonial-quote-icon"></i>
+          <p class="testimonial-quote">"Em rất bất ngờ với môi trường học tập ở đây. 60% thời gian học bằng tiếng Anh giúp em cải thiện vượt bậc khả năng ngoại ngữ chuyên ngành. Giờ đây, đọc tài liệu ACCA, ICAEW với em không còn là trở ngại mà là trải nghiệm thú vị!"</p>
+          <p class="testimonial-name">Lã Thanh Huyền</p>
+          <p class="testimonial-role">Sinh viên khoá K61 · CQ61/22.08CLC</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-avatar-wrap">
+            <img src="assets/images/student3.jpg" alt="Chân dung sinh viên Nguyễn Minh Trí" loading="lazy" class="testimonial-avatar-img">
+          </div>
+          <i data-lucide="quote" class="testimonial-quote-icon"></i>
+          <p class="testimonial-quote">"Là một sinh viên chuyên ngành kiểm toán theo định hướng CCQT, em đã trưởng thành trong sự năng động, quan tâm đến từ các thầy cô giảng viên trong trường và các bạn đồng trang lứa. Không chỉ vậy, cơ sở vật chất của trường thực sự mới và đầy đủ"</p>
+          <p class="testimonial-name">Nguyễn Minh Trí</p>
+          <p class="testimonial-role">Sinh viên khoá K62 · CQ62/22.01QT</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-avatar-wrap">
+            <img src="assets/images/student4.jpg" alt="Chân dung sinh viên Nguyễn Ngọc Khánh" loading="lazy" class="testimonial-avatar-img">
+          </div>
+          <i data-lucide="quote" class="testimonial-quote-icon"></i>
+          <p class="testimonial-quote">"Là sinh viên năm nhất khoá K63, em cảm thấy vô cùng may mắn khi được học tập trong môi trường năng động tại đây. Từ sự dìu dắt tận tâm của giảng viên đến cơ hội tiếp cận thực tế qua các workshop và cuộc thi chuyên môn, mọi thứ đều vượt xa mong đợi của em. Với em, đây chính là môi trường tuyệt vời nhất để gửi gắm thanh xuân và phát triển bản thân."</p>
+          <p class="testimonial-name">Nguyễn Ngọc Khánh</p>
+          <p class="testimonial-role">Sinh viên khoá K63 · CQ63.10.01QT.07</p>
+        </article>
+
+      </div>
+      <p class="testimonial-swipe-hint md:hidden">← Vuốt để xem thêm →</p>
+    </div>
+  </section>
+
+  <!-- ============ THÔNG TIN TUYỂN SINH 2026 ============ -->
+  <section id="tuyen-sinh" class="section-ivory admission-section">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Quan trọng nhất</p>
+        <h2 class="section-title">Thông tin tuyển sinh 2026</h2>
+      </div>
+
+      <div class="admission-panel" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="admission-row">
+          <span class="admission-label">Tên chương trình</span>
+          <span class="admission-value">Kiểm toán (Định hướng Chứng chỉ Quốc tế ICAEW CFAB)</span>
+        </div>
+        <div class="admission-row">
+          <span class="admission-label">Mã ngành (mã chương trình)</span>
+          <span class="admission-value admission-value--code">7340302</span>
+        </div>
+        <div class="admission-row">
+          <span class="admission-label">Mã xét tuyển</span>
+          <span class="admission-value admission-value--code admission-value--highlight">HC1001QT</span>
+        </div>
+        <div class="admission-row">
+          <span class="admission-label">Tổ hợp xét tuyển</span>
+          <span class="admission-value">
+            <span class="combo-chip">A01</span>
+            <span class="combo-chip">D01</span>
+            <span class="combo-chip">D07</span>
+            <span class="combo-chip">X26</span>
+          </span>
+        </div>
+        <div class="admission-row admission-row--methods">
+          <span class="admission-label">Phương thức xét tuyển</span>
+          <ul class="admission-methods">
+            <li><strong>PT1</strong> — Xét tuyển thẳng/ưu tiên theo quy định Bộ GD&amp;ĐT và Học viện</li>
+            <li><strong>PT2</strong> — Xét tuyển kết hợp theo quy định của Học viện Tài chính</li>
+            <li><strong>PT3</strong> — Xét điểm thi tốt nghiệp THPT năm 2026</li>
+          </ul>
+        </div>
+
+        <div class="admission-actions">
+          <a href="https://forms.gle/k5D3eEL2wq5yobf47" target="_blank" rel="noopener" class="btn-gold">
+            Đăng ký tư vấn
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Q&A ============ -->
+  <section id="faq" class="section-ivory">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow text-gold-600">Giải đáp thắc mắc</p>
+        <h2 class="section-title">Q&amp;A — Câu hỏi thường gặp</h2>
+      </div>
+
+      <div class="faq-list" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>ICAEW CFAB là gì?</span>
+            <i data-lucide="chevron-down" class="faq-chevron"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Chứng chỉ quốc tế về Tài chính, Kế toán và Kinh doanh do Viện Kế toán Công chứng Anh và xứ Wales (ICAEW) cấp — nền tảng để theo đuổi chứng chỉ ACA sau này.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Chương trình học bằng tiếng Anh nhiều không? Nếu tiếng Anh chưa tốt thì sao?</span>
+            <i data-lucide="chevron-down" class="faq-chevron"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Tỷ lệ 50% Anh – 50% Việt; năm nhất được xây nền tảng Anh ngữ học thuật trước khi vào các học phần chuyên ngành bằng tiếng Anh từ năm 2.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Học chương trình này thì học phí có cao hơn chương trình chuẩn không?</span>
+            <i data-lucide="chevron-down" class="faq-chevron"></i>
+          </button>
+          <div class="faq-answer">
+            <p><em>Cần xác nhận số liệu thật từ Học viện Tài chính — hiện tài liệu chưa đề cập học phí. <!-- TODO: cập nhật khi ban tuyển sinh cung cấp số liệu chính thức --></em></p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Tốt nghiệp có mặc định nhận được chứng chỉ CFAB không?</span>
+            <i data-lucide="chevron-down" class="faq-chevron"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Không. Sinh viên chắc chắn nhận <strong>bằng cử nhân</strong>; chứng chỉ CFAB và các chứng chỉ quốc tế khác là <strong>cơ hội thi thêm</strong> trong quá trình học.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Ra trường có thể làm việc ở đâu?</span>
+            <i data-lucide="chevron-down" class="faq-chevron"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Ba nhóm cơ hội chính: Khối Nhà nước, Khối Doanh nghiệp, và Khối Đào tạo &amp; Nghiên cứu — xem chi tiết ở mục <a href="#nghe-nghiep">Cơ hội nghề nghiệp</a> phía trên.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA CUỐI TRANG + QR ============ -->
+  <section id="lien-he" class="cta-final">
+    <div class="max-w-5xl mx-auto px-5 md:px-8 py-20 md:py-24 text-center">
+      <p class="eyebrow text-gold-500" data-aos="fade-up">Đừng bỏ lỡ cơ hội</p>
+      <h2 class="font-display font-800 text-ivory-50 text-3xl md:text-5xl leading-tight mt-3" data-aos="fade-up" data-aos-delay="50">
+        Sẵn sàng chinh phục Chương trình đào tạo Kiểm toán<br class="hidden md:block"> Định hướng Chứng chỉ Quốc tế ICAEW CFAB?
+      </h2>
+
+      <div class="cta-qr-block" data-aos="zoom-in" data-aos-delay="150">
+        <div class="cta-qr-frame">
+          <img src="assets/qr/qr-code-final.png.jpg" alt="Mã QR truy cập trang thông tin tuyển sinh ngành Kiểm toán ICAEW CFAB" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block;">
+        </div>
+        <p class="cta-qr-caption">Quét mã QR để theo dõi toàn bộ thông tin chương trình bất cứ lúc nào</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mt-8" data-aos="fade-up" data-aos-delay="200">
+        <a href="https://forms.gle/k5D3eEL2wq5yobf47" target="_blank" rel="noopener" class="btn-gold btn-gold--lg">
+          Đăng ký tư vấn ngay
+          <i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-14">
+    <div class="grid md:grid-cols-[1.2fr_1fr_1fr] gap-10">
+
+      <div>
+        <div class="flex items-center gap-3">
+          <img src="assets/icons/logo.png" alt="Logo Học viện Tài chính AOF" class="footer-logo" loading="lazy">
+        </div>
+        <p class="footer-desc">Chương trình Kiểm toán — Định hướng Chứng chỉ Quốc tế ICAEW CFAB. Khoa Kế toán, Học viện Tài chính (AOF).</p>
+
+        <div class="footer-qr">
+          <div class="footer-qr-frame" style="overflow:hidden;">
+            <img src="assets/qr/qr-code-final.png.jpg" alt="Mã QR trang thông tin tuyển sinh" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block;">
+          </div>
+          <span class="footer-qr-text">Quét để xem trên điện thoại</span>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Liên hệ tuyển sinh</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>
+              <strong class="text-gold-500 text-xs uppercase tracking-wide block mb-1">Miền Bắc (Hà Nội)</strong>
+              <a href="tel:0961481086">0961.481.086</a> &nbsp;&middot;&nbsp; <a href="tel:0967684086">0967.684.086</a>
+            </span>
+          </li>
+          <li>
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>
+              <strong class="text-gold-500 text-xs uppercase tracking-wide block mb-1">Miền Nam (TP. HCM)</strong>
+              <a href="tel:0983069688">0983.069.688</a> &nbsp;&middot;&nbsp; <a href="tel:0961767688">0961.767.688</a>
+            </span>
+          </li>
+          <li>
+            <i data-lucide="map-pin" class="w-4 h-4"></i>
+            <a href="https://maps.app.goo.gl/oHfCgARCeRue5GoZ6" target="_blank" rel="noopener">Số 58 Lê Văn Hiến, Bắc Từ Liêm, Hà Nội</a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Mạng xã hội &amp; Liên kết</h4>
+        <ul class="footer-contact-list">
+          <li><i data-lucide="facebook" class="w-4 h-4"></i><a href="https://www.facebook.com/KiemtoanCTDHCCQT" target="_blank" rel="noopener">Fanpage Kiểm toán Định hướng chứng chỉ quốc tế AOF</a></li>
+          <li><i data-lucide="external-link" class="w-4 h-4"></i><a href="https://forms.gle/k5D3eEL2wq5yobf47" target="_blank" rel="noopener">Form đăng ký tư vấn</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Học viện Tài chính (AOF). Bản quyền nội dung thuộc về Học viện Tài chính.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+<!-- Placeholder close tag markers used later by str_replace to inject content -->
+</body>
+</html>
